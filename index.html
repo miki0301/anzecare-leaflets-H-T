@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【安澤暖心健康報】聽懂血壓密碼，給心臟最舒適的節奏</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts (Noto Sans TC) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- 引入 FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#2a5599', // 搭配安澤LOGO的深藍色
+                            light: '#f0f4f8', // 柔和的暖灰粉藍色背景
+                            accent: '#4785d6'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f0f4f8; /* 柔和粉藍/暖灰色 */
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        @media print {
+            body { background: white; }
+            .glass-card { box-shadow: none; border: none; max-width: 100%; margin: 0; padding: 0; }
+            @page { margin: 0.8cm 1cm; size: A4 portrait; }
+            .no-print { display: none; }
+            /* 強制列印時內文字體至少 14pt，並加強行距，保證一頁 A4 */
+            p, .print-text-large { font-size: 14pt !important; line-height: 1.5 !important; }
+            h3 { font-size: 16pt !important; }
+            h2 { font-size: 18pt !important; }
+            .text-xs { font-size: 11pt !important; }
+            .print-py-none { padding-top: 0px !important; padding-bottom: 0px !important; }
+            .print-my-small { margin-top: 8px !important; margin-bottom: 8px !important; }
+            .print-gap-small { gap: 12px !important; }
+            .print-p-small { padding: 12px !important; }
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased min-h-screen py-4 px-4 md:px-8">
+
+    <!-- 主容器 -->
+    <div class="max-w-4xl mx-auto glass-card rounded-3xl shadow-xl overflow-hidden">
+        
+        <!-- 頂部/標題區 -->
+        <header class="bg-white px-6 py-6 md:py-8 border-b-4 border-brand text-center relative print-py-none">
+            <!-- 裝飾背景 -->
+            <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10 pointer-events-none">
+                <i class="fa-solid fa-heart-pulse absolute -right-10 -top-10 text-9xl text-brand"></i>
+                <i class="fa-solid fa-droplet absolute left-5 bottom-5 text-6xl text-blue-400"></i>
+            </div>
+
+            <!-- LOGO -->
+            <img src="安澤健康顧問%20Anzecare%20Health.png" alt="安澤健康顧問 Anzecare Health" class="h-14 md:h-16 mx-auto mb-3 relative z-10 object-contain">
+            
+            <p class="text-brand-accent font-bold tracking-widest mb-1.5 text-base md:text-lg relative z-10">【安澤暖心健康報】</p>
+            <h1 class="text-3xl md:text-4xl font-black text-brand leading-tight relative z-10">
+                心血管的溫柔提醒<br>
+                <span class="text-2xl md:text-3xl mt-1.5 block text-gray-700 font-bold">聽懂血壓密碼，給心臟最<span class="gradient-text">舒適的節奏</span></span>
+            </h1>
+        </header>
+
+        <!-- 內容區 -->
+        <main class="p-6 md:p-8 space-y-6 print-p-small">
+
+            <!-- 專業解密 -->
+            <section class="space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand text-white w-10 h-10 rounded-full flex items-center justify-center text-xl shadow-md shrink-0">
+                        <i class="fa-solid fa-faucet-drip"></i>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">專業解密：血管水管與水壓的平衡</h2>
+                </div>
+                
+                <p class="text-gray-700 leading-relaxed text-lg md:text-xl font-medium print-text-large">
+                    在醫學上，血壓指的是「血液流經血管時，對血管壁所產生的壓力」。如果用我們熟悉的生活場景來比喻：
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-4 print-gap-small">
+                    <!-- 收縮壓 卡片 -->
+                    <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-2xl shadow-sm transition hover:shadow-md print-p-small">
+                        <div class="flex items-center gap-3 mb-1.5 text-blue-700">
+                            <i class="fa-solid fa-gauge-high text-3xl"></i>
+                            <div>
+                                <h3 class="text-xl font-bold">收縮壓（高壓）</h3>
+                                <span class="text-base font-bold">心臟打水出發</span>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 text-base md:text-lg leading-relaxed font-medium print-text-large">
+                            就像馬達（心臟）用力把水打出去那一剎那，水管壁承受的<strong>最高壓力</strong>。
+                        </p>
+                    </div>
+
+                    <!-- 舒張壓 卡片 -->
+                    <div class="bg-slate-50 border-l-4 border-slate-500 p-4 rounded-r-2xl shadow-sm transition hover:shadow-md print-p-small">
+                        <div class="flex items-center gap-3 mb-1.5 text-slate-700">
+                            <i class="fa-solid fa-gauge text-3xl"></i>
+                            <div>
+                                <h3 class="text-xl font-bold">舒張壓（低壓）</h3>
+                                <span class="text-base font-bold">馬達休息放鬆</span>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 text-base md:text-lg leading-relaxed font-medium print-text-large">
+                            就像馬達休息放鬆時，水管壁承受的<strong>最低壓力</strong>。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 安澤的專業提醒 -->
+                <div class="bg-brand-light border border-brand/20 p-4 rounded-2xl relative overflow-hidden print-p-small">
+                    <h4 class="text-brand font-bold text-xl mb-1.5 flex items-center gap-2 relative z-10">
+                        <i class="fa-solid fa-lightbulb text-amber-500"></i> 安澤的專業提醒
+                    </h4>
+                    <p class="text-gray-700 leading-relaxed text-base md:text-lg font-medium print-text-large relative z-10">
+                        如果身體長期處於高壓、熬夜、高鹽飲食或缺乏運動的狀態，血管這條水管就會開始變硬、失去彈性。心臟馬達就必須用更大的力氣去推，這就是<strong>「高血壓」</strong>（標準值應維持在 <strong class="text-brand">120/80 mmHg</strong> 以下）。它通常沒有明顯不舒服，但在它出狀況前，提早給予關心，就是對自己最好的投資！
+                    </p>
+                </div>
+            </section>
+
+            <!-- 3個核心生活處方 -->
+            <section class="space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="bg-emerald-500 text-white w-10 h-10 rounded-full flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-apple-whole"></i>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">生活處方箋：舒緩血管壓力的 3 個減壓提案</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-4 print-gap-small">
+                    <!-- 提案 1 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 text-center hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div class="bg-amber-50 text-amber-500 w-14 h-14 mx-auto rounded-full flex items-center justify-center text-2xl mb-2">
+                            <i class="fa-solid fa-salt-shaker">🧂</i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-1.5">1. 減鹽多鉀魔法</h3>
+                        <p class="text-gray-700 text-base md:text-lg leading-relaxed font-medium print-text-large">
+                            點湯麵時<strong class="text-amber-600">不喝湯</strong>、沾醬改用小碟。多吃空心菜、香蕉與奇異果幫助排出多餘鈉離子。
+                        </p>
+                    </div>
+
+                    <!-- 提案 2 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 text-center hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div class="bg-emerald-50 text-emerald-500 w-14 h-14 mx-auto rounded-full flex items-center justify-center text-2xl mb-2">
+                            <i class="fa-solid fa-shoe-prints"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-1.5">2. 無壓力輕運動</h3>
+                        <p class="text-gray-700 text-base md:text-lg leading-relaxed font-medium print-text-large">
+                            每週3-4天快走30分鐘，達到<strong class="text-emerald-600">微喘、能說話但不能唱歌</strong>的程度。溫和按摩血管，提升彈性。
+                        </p>
+                    </div>
+
+                    <!-- 提案 3 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 text-center hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div class="bg-blue-50 text-blue-500 w-14 h-14 mx-auto rounded-full flex items-center justify-center text-2xl mb-2">
+                            <i class="fa-solid fa-moon"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-1.5">3. 睡前心靈除壓</h3>
+                        <p class="text-gray-700 text-base md:text-lg leading-relaxed font-medium print-text-large">
+                            睡前放下手機，閉眼做5次<strong class="text-blue-600">深沉腹式呼吸</strong>（吸氣4秒、吐氣6秒）。穩定神經，讓血管得到充足修復。
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 722居家安心量 -->
+            <section class="bg-amber-50 border border-amber-200 p-4 rounded-2xl print-p-small">
+                <h4 class="text-amber-800 font-bold text-xl mb-1 flex items-center gap-2">
+                    <i class="fa-solid fa-house-medical"></i> 居家安心量：請落實「722 原則」
+                </h4>
+                <p class="text-gray-700 text-base md:text-lg leading-relaxed font-medium print-text-large">
+                    血壓會隨情緒、天氣波動。建議連續測量 <strong>7</strong> 天、每天量 <strong>2</strong> 次（早晚各一）、每次量 <strong>2</strong> 遍取平均值並記錄下來，這會是醫師診斷時最棒的依據。
+                </p>
+            </section>
+
+            <!-- 就醫與諮詢 -->
+            <section class="grid md:grid-cols-2 gap-4 pt-1 print-gap-small">
+                <!-- 建議就醫科別 -->
+                <div class="bg-gray-50 p-4 rounded-2xl border border-gray-200 flex flex-col justify-center print-p-small">
+                    <h3 class="text-lg font-bold text-gray-800 mb-2 flex items-center gap-2">
+                        <i class="fa-regular fa-hospital text-brand"></i> 建議就醫 / 追蹤科別
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-white px-3 py-1.5 rounded-full text-base font-semibold text-gray-700 shadow-sm border border-gray-100">心臟內科</span>
+                        <span class="bg-white px-3 py-1.5 rounded-full text-base font-semibold text-gray-700 shadow-sm border border-gray-100">家庭醫學科</span>
+                        <span class="bg-white px-3 py-1.5 rounded-full text-base font-semibold text-gray-700 shadow-sm border border-gray-100">一般內科</span>
+                    </div>
+                </div>
+
+                <!-- 安心諮詢管道 -->
+                <div class="bg-brand text-white p-4 rounded-2xl shadow-lg relative overflow-hidden print-p-small">
+                    <div class="absolute -right-4 -bottom-4 opacity-10">
+                        <i class="fa-solid fa-comments text-7xl"></i>
+                    </div>
+                    <h3 class="font-bold mb-1 flex items-center gap-2 relative z-10 text-lg">
+                        <i class="fa-solid fa-headset"></i> 安心諮詢管道
+                    </h3>
+                    <p class="text-brand-light text-base md:text-lg leading-relaxed relative z-10 font-medium print-text-large">
+                        若您對報告數值有疑問，歡迎預約諮詢公司的<strong>特約臨場健康服務護理師</strong>，讓我們成為您的健康後盾。
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- 頁尾/免責聲明 -->
+        <footer class="bg-gray-100 py-4 px-6 text-center border-t border-gray-200 flex flex-col items-center">
+            <!-- 頁尾 LOGO -->
+            <img src="安澤健康顧問%20Anzecare%20Health.png" alt="安澤健康顧問 Anzecare Health" class="h-8 md:h-10 mb-2 object-contain opacity-75 hover:opacity-100 transition-opacity duration-300">
+            
+            <p class="text-sm md:text-base text-gray-600 flex items-center justify-center gap-2 font-medium">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                免責聲明：本單張僅供健康衛教參考，具體診斷、用藥與治療請遵照醫囑。
+            </p>
+            <p class="text-xs md:text-sm text-gray-500 mt-1">&copy; 安澤健康顧問 Anzecare Health Consulting</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
